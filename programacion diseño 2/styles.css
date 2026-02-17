@@ -1,0 +1,198 @@
+:root {
+    --bg-color: #021f1c;      /* fondo principal oscuro */
+    --text-color: rgb(17, 168, 143);
+    --footer-bg: #0b2e2a;
+}
+
+light-mode {
+    --bg-color: #ffffff;
+    --text-color: #f5f3f3;
+    --footer-bg: #eaeaea;
+    }
+
+body {
+     background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: 0.3s ease;
+    background-color: rgb(97, 202, 150);
+    color: black;
+    transition: 0.3s;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 20px;
+    color: var(--text-color);
+    }
+
+.light-mode {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --footer-bg: #eaeaea;
+
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+h1 {
+    color: var(--text-color);
+    font-family: "Playwrite NZ Basic", cursive;
+    
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: 36px;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Work Sans', sans-serif;
+    color: var(--secondary-color);
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 28px;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+header p {
+    background-color: rgba(4, 1, 28, 0.212);
+    padding: 8px;
+    border-radius: 1rem;
+    color: white
+}
+
+.hero {
+  background-image: url("acerca-demi.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 80px 40px;
+  border-radius: 20px;
+}
+header h1, header h2 {
+    background-color: #00000075;
+    padding: 10px;
+    border-radius: 1.2rem;
+}
+
+ul p {
+    background-color: rgba(7, 63, 49, 0.212);
+    padding: 6px;
+    border-radius: 0.8rem;
+    color: white;
+    max-width: 80%;
+}
+
+.contenedor {
+    width: 100%;
+    margin: 1.5rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 1.3rem;
+    padding: 2rem 1rem;
+    background-color: #053527;
+    box-shadow: 0 4px 12px #053527;
+    color: #36d4bf;
+    max-width: 800px;
+}
+
+.contenedor ul, .contenedor ol {
+    max-width: 80%;
+}
+
+.contenedor p {
+    max-width: 80%;
+    
+}
+
+.contenedor h2 {
+    color: #fff;
+}
+
+.contener-imagenes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 600px;
+}
+
+header {
+    background-color: #e6ccff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    background-image: url('/assets/portada.png');
+    background-size: cover;
+    background-position: center;
+}
+a {
+    color: var(--white);
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+    color: var(--container-bg-color);
+}
+footer {
+   background-color: var(--footer-bg);
+    color: var(--text-color);
+    padding: 30px;
+    text-align: left;
+}
+
+/* MODO CLARO */
+.light-mode {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --footer-bg: #eaeaea
+
+}
+
+footer h2 {
+    margin: 0;
+    font-size: 1.9rem;
+    color: var(--container-bg-color);
+}
+
+footer span {
+    font-weight: 600;
+    color: var(--container-bg-color);
+}
+
+@media screen and (max-width: 712px) {
+    .contener-imagenes {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    body {
+        padding: 0;
+    }
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+    
+}
